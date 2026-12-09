@@ -1,0 +1,6 @@
+Chinnakit Music Center
+
+source/ = editable React + Vite source code.
+github-pages/ = built site, no additional build required.
+
+Upload the contents of github-pages/ to the root of a GitHub repository (keep the assets/ folder). In Settings > Pages, select Deploy from a branch, then main and / (root).
